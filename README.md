@@ -23,7 +23,7 @@ Note: This is a fork of https://github.com/maseya/z3pr-js
 Using npm to install as an ES6 module:
 
 ```
-$ npm i @maseya/z3pr
+$ npm i @jaxxy/z3pr
 ```
 
 Alternatively, an UMD build (minified, with source map) is available through npm:
@@ -32,14 +32,14 @@ Alternatively, an UMD build (minified, with source map) is available through npm
 $ npm i @maseya/z3pr-umd
 ```
 
-Or from the [release page](https://github.com/maseya/z3pr-js/releases).
+Or from the [release page](https://github.com/AngelicJax/z3pr-js/releases).
 
 ## Usage
 
 Import the ES6 module:
 
 ```
-import { randomize } from 'z3pr';
+import { randomize } from '@jaxxy/z3pr';
 ```
 
 In browser with the UMD build:
@@ -160,6 +160,7 @@ We use it in hopes having the best working environment we can.
 
 - [Nelson Garcia](https://github.com/bonimy): Project leader and original C# programmer.
 - [HalfARebel](https://github.com/rebelusquo): Java Script port implementer.
+- [AngelicJax](https://github.com/AngelicJax): TypeScript definitions and Map Rando support
 
 ## License
 

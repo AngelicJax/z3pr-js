@@ -2,6 +2,8 @@
 
 JavaScript app to randomize palettes in The Legend of Zelda: A Link to the Past.
 
+Note: This is a fork of https://github.com/maseya/z3pr-js
+
 ## Table of Contents
 
 - [Link to the Past Palette Randomizer](#link-to-the-past-palette-randomizer)
@@ -78,6 +80,11 @@ randomize(rom, { mode: 'maseya', seed: 0x01234567 });
     - `[options.randomize_sword]` (boolean): Modify the palette of Link's sword if true.
     - `[options.randomize_shield]` (boolean): Modify the palette of Link's shield if true.
     - `[options.randomize_hud]` (boolean): Modify the palette of the HUD if true.
+    - `[options.map_rando]` (boolean): Set to true if the ROM was made by
+      [z3-map-rando](https://github.com/blkerby/z3-map-rando), which stores its
+      overworld palettes elsewhere. This also updates the ROM's checksum, and
+      throws an exception if the ROM is not a z3-map-rando ROM. A 512 byte
+      copier header is allowed.
     - `[options.seed]` (number|number[..3]): The optional seed number(s). Up to
       three 32 bit integer numbers can be specified. If no numbers are present
       the standard `random` function will be used for seeding internally.
@@ -88,6 +95,11 @@ randomize(rom, { mode: 'maseya', seed: 0x01234567 });
     - *yield* (color_f): An object compatible with values returned by the
       `color_f` function.
         - `color_f` (function): A function that creates RGB color component values.
+    - With `options.map_rando` and `options.randomize_overworld`, the function is
+      called a second time to color the overworld. The `maseya` and `classic`
+      modes then take six values: one each for reds, oranges and yellows,
+      greens, blues, and purples, and one for grays. The `dizzy`, `sick` and
+      `puke` modes take one value per distinct color.
 
 **Returns**
 

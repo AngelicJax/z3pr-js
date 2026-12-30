@@ -1,8 +1,8 @@
 {
-  "name": "@maseya/z3pr",
+  "name": "@jaxxy/z3pr",
   "version": "1.0.2",
   "scripts": {
-    "test": "mocha -r esm \"./spec/**/*_spec.js\"",
+    "test": "mocha \"./spec/**/*_spec.js\"",
     "build": "browserify -d -s z3pr -t babelify -p tinyify src/index.js | exorcist dist/z3pr-umd.map.js > dist/z3pr-umd.js"
   },
   "dependencies": {
@@ -14,8 +14,8 @@
     "babelify": "^10.0.0",
     "browserify": "^16.5.2",
     "chai": "^4.2.0",
-    "esm": "^3.2.25",
     "exorcist": "^1.0.1",
+    "mocha": "^12.0.3",
     "tinyify": "^3.0.0"
   },
   "main": "src/index.js",
@@ -36,15 +36,16 @@
   "license": "LGPL-3.0+",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Maseya/z3pr-js.git"
+    "url": "https://github.com/JaxxyIV/z3pr-js.git"
   },
-  "homepage": "https://github.com/Maseya/z3pr-js#readme.md",
+  "homepage": "https://github.com/JaxxyIV/z3pr-js#readme.md",
   "bugs": {
-    "url": "https://github.com/Maseya/z3pr-js/issues"
+    "url": "https://github.com/JaxxyIV/z3pr-js/issues"
   },
   "author": "Nelson Garcia <swr.ngarcia@gmail.com> (https://github.com/bonimy)",
   "contributors": [
-    "Rebelus Quo <rebelusquo@tutanota.com>"
+    "Rebelus Quo <rebelusquo@tutanota.com>",
+    "Jaxxy (https://github.com/JaxxyIV)"
   ],
   "keywords": [
     "legend of zelda",

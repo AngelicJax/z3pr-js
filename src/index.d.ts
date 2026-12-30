@@ -27,6 +27,8 @@ type PaletteRandomizerOptions<T extends SeedValue> = {
     randomize_sword?: boolean,
     randomize_shield?: boolean,
     randomize_hud?: boolean,
+    /** Set to true if the ROM was made by z3-map-rando. */
+    map_rando?: boolean,
     seed?: T,
 };
 
